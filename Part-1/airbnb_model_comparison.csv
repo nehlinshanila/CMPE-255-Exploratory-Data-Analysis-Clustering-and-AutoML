@@ -1,0 +1,7 @@
+model,MAE,RMSE,R2
+Histogram Gradient Boosting,65.348905,176.368147,0.223055
+Random Forest,65.0401,177.459812,0.213407
+Gradient boosting without anomaly removal,65.87417,180.22992,0.188659
+AutoViML,67.810845,182.5199,0.16791
+Ridge,71.984934,185.967714,0.136177
+Median baseline,82.730899,205.100619,-0.050712
