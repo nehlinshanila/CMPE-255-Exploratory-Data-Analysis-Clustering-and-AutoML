@@ -12,8 +12,8 @@ This project demonstrates an end-to-end data mining workflow on two public Kaggl
 
 ## Video walkthrough
 
-- Part 1 (Airbnb and energy notebooks): **[Replace with your YouTube video URL after uploading]**
-- Part 2 (Databricks agentic EDA): **[Replace with your Part 2 YouTube video URL after uploading]**
+- Part 1 (Airbnb and energy notebooks): https://youtu.be/FC0Y_YKAlmE
+- Part 2 (Databricks agentic EDA): https://youtu.be/zI7yt34is3I
 
 ## Repository structure
 
